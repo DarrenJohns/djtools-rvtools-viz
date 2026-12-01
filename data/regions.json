@@ -133,6 +133,20 @@
     "name": "newzealandnorth"
   },
   {
+    "displayName": "Southeast Asia 3",
+    "geographyGroup": "Asia Pacific",
+    "latitude": "1.62378",
+    "longitude": "103.630158",
+    "name": "southeastasia3"
+  },
+  {
+    "displayName": "Taiwan North",
+    "geographyGroup": "Asia Pacific",
+    "latitude": "25.0174719",
+    "longitude": "121.3662962",
+    "name": "taiwannorth"
+  },
+  {
     "displayName": "Canada Central",
     "geographyGroup": "Canada",
     "latitude": "43.653",

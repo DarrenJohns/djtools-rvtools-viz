@@ -1,13 +1,13 @@
 {
-  "failedRegions": [],
   "regionsWithData": 2,
-  "lastUpdated": "2026-11-01T07:07:55Z",
+  "failedRegions": [],
+  "physicalRegionCount": 65,
+  "lastUpdatedDisplay": "December 2026",
+  "lastUpdated": "2026-12-01T17:01:09Z",
   "availableRegions": [
     "australiaeast",
     "newzealandnorth"
   ],
-  "physicalRegionCount": 63,
-  "lastUpdatedDisplay": "November 2026",
-  "totalVmSkus": 2314,
+  "totalVmSkus": 2408,
   "totalDiskSkus": 134
 }

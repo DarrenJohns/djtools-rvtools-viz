@@ -1,8 +1,8 @@
 {
   "region": "newzealandnorth",
   "regionDisplayName": "New Zealand North",
-  "lastUpdated": "2026-11-01T07:07:55Z",
-  "skuCount": 1085,
+  "lastUpdated": "2026-12-01T17:01:09Z",
+  "skuCount": 1103,
   "skus": [
     {
       "name": "Standard_D2ads_v7",
@@ -21,6 +21,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -42,6 +43,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -63,6 +65,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -84,6 +87,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -105,6 +109,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -126,6 +131,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -147,6 +153,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -168,6 +175,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -189,6 +197,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -210,6 +219,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -231,6 +241,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -252,6 +263,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -273,6 +285,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -294,6 +307,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -315,6 +329,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -336,6 +351,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -357,6 +373,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -378,6 +395,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -399,6 +417,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -420,6 +439,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -441,6 +461,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -462,6 +483,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -483,6 +505,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -504,6 +527,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -525,6 +549,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -546,6 +571,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -567,6 +593,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -588,6 +615,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -609,6 +637,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -630,6 +659,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -651,6 +681,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -672,6 +703,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -693,6 +725,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -714,6 +747,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -735,6 +769,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -756,6 +791,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -777,6 +813,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -798,6 +835,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -819,6 +857,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -840,6 +879,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3343,6 +3383,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3364,6 +3405,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3385,6 +3427,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3406,6 +3449,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3427,6 +3471,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3448,6 +3493,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3469,6 +3515,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3490,6 +3537,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3511,6 +3559,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3532,6 +3581,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3553,6 +3603,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3574,6 +3625,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3595,6 +3647,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3616,6 +3669,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3637,6 +3691,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3658,6 +3713,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3679,6 +3735,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3700,6 +3757,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3721,6 +3779,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3742,6 +3801,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3763,6 +3823,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3784,7 +3845,29 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E160ads_v7",
+      "family": "StandardEadsv7Family",
+      "tier": "Standard",
+      "size": "E160ads_v7",
+      "vCPUs": 160,
+      "memoryGB": 1280.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "2"
       ],
       "restrictions": []
     },
@@ -3805,6 +3888,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3826,6 +3910,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3847,6 +3932,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3868,6 +3954,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3889,6 +3976,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3910,6 +3998,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3931,6 +4020,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3952,6 +4042,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3973,6 +4064,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -3994,6 +4086,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4015,6 +4108,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4036,6 +4130,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4057,6 +4152,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4078,6 +4174,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4099,6 +4196,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4120,6 +4218,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4141,6 +4240,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4162,6 +4262,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4183,6 +4284,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4204,6 +4306,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4225,6 +4328,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -4246,6 +4350,396 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E160as_v7",
+      "family": "StandardEasv7Family",
+      "tier": "Standard",
+      "size": "E160as_v7",
+      "vCPUs": 160,
+      "memoryGB": 1280.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "2"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E2bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E2bds_v6",
+      "vCPUs": 2,
+      "memoryGB": 16.0,
+      "maxDataDisks": 8,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E4bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E4bds_v6",
+      "vCPUs": 4,
+      "memoryGB": 32.0,
+      "maxDataDisks": 12,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E8bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E8bds_v6",
+      "vCPUs": 8,
+      "memoryGB": 64.0,
+      "maxDataDisks": 24,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E16bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E16bds_v6",
+      "vCPUs": 16,
+      "memoryGB": 128.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E32bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E32bds_v6",
+      "vCPUs": 32,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E48bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E48bds_v6",
+      "vCPUs": 48,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E64bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E64bds_v6",
+      "vCPUs": 64,
+      "memoryGB": 512.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E96bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E96bds_v6",
+      "vCPUs": 96,
+      "memoryGB": 768.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E2bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E2bs_v6",
+      "vCPUs": 2,
+      "memoryGB": 16.0,
+      "maxDataDisks": 8,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E4bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E4bs_v6",
+      "vCPUs": 4,
+      "memoryGB": 32.0,
+      "maxDataDisks": 12,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E8bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E8bs_v6",
+      "vCPUs": 8,
+      "memoryGB": 64.0,
+      "maxDataDisks": 24,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E16bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E16bs_v6",
+      "vCPUs": 16,
+      "memoryGB": 128.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E32bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E32bs_v6",
+      "vCPUs": 32,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E48bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E48bs_v6",
+      "vCPUs": 48,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E64bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E64bs_v6",
+      "vCPUs": 64,
+      "memoryGB": 512.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E96bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E96bs_v6",
+      "vCPUs": 96,
+      "memoryGB": 768.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7371,6 +7865,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7392,6 +7887,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7413,6 +7909,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7434,6 +7931,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7455,6 +7953,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7476,6 +7975,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7497,6 +7997,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7518,6 +8019,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7539,6 +8041,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7560,6 +8063,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7581,6 +8085,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7602,6 +8107,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7623,6 +8129,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7644,6 +8151,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7665,6 +8173,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7686,6 +8195,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7707,6 +8217,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7728,6 +8239,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7809,7 +8321,7 @@
       "vCPUs": 16,
       "memoryGB": 32.0,
       "maxDataDisks": 32,
-      "maxNICs": 4,
+      "maxNICs": 8,
       "cpuArchitecture": "x64",
       "hyperVGenerations": "V2",
       "acceleratedNetworking": true,
@@ -7910,6 +8422,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7931,6 +8444,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7952,6 +8466,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7973,6 +8488,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -7994,6 +8510,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8015,6 +8532,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8036,6 +8554,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8057,6 +8576,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8078,6 +8598,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8099,6 +8620,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8120,6 +8642,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8141,6 +8664,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8162,6 +8686,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8183,6 +8708,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8204,6 +8730,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8225,6 +8752,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8246,6 +8774,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8267,6 +8796,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8288,6 +8818,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8309,6 +8840,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8330,6 +8862,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8351,6 +8884,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8372,6 +8906,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8393,6 +8928,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8414,6 +8950,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8435,6 +8972,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8456,6 +8994,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8477,6 +9016,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8498,6 +9038,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8579,7 +9120,7 @@
       "vCPUs": 16,
       "memoryGB": 128.0,
       "maxDataDisks": 32,
-      "maxNICs": 4,
+      "maxNICs": 8,
       "cpuArchitecture": "x64",
       "hyperVGenerations": "V2",
       "acceleratedNetworking": true,
@@ -8680,6 +9221,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8701,6 +9243,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8722,6 +9265,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8743,6 +9287,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8764,6 +9309,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8785,6 +9331,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8806,6 +9353,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8827,6 +9375,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8848,6 +9397,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8869,6 +9419,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8890,6 +9441,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8911,6 +9463,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8932,6 +9485,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8953,6 +9507,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8974,6 +9529,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -8995,6 +9551,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9016,6 +9573,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9037,6 +9595,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9058,6 +9617,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9079,6 +9639,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9160,7 +9721,7 @@
       "vCPUs": 16,
       "memoryGB": 64.0,
       "maxDataDisks": 32,
-      "maxNICs": 4,
+      "maxNICs": 8,
       "cpuArchitecture": "x64",
       "hyperVGenerations": "V2",
       "acceleratedNetworking": true,
@@ -9261,6 +9822,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9282,6 +9844,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9303,6 +9866,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9324,6 +9888,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9345,6 +9910,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9366,6 +9932,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9387,6 +9954,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9408,6 +9976,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -9429,6 +9998,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "2",
         "3"
       ],
       "restrictions": []
@@ -22926,6 +23496,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -22947,6 +23518,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -22968,6 +23540,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -22989,6 +23562,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23010,6 +23584,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23031,6 +23606,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23052,6 +23628,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23337,6 +23914,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23358,6 +23936,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23907,6 +24486,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23928,6 +24508,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23949,6 +24530,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23970,6 +24552,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -23991,6 +24574,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24012,6 +24596,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24033,6 +24618,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24362,6 +24948,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24383,6 +24970,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24404,6 +24992,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24425,6 +25014,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24446,6 +25036,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24467,6 +25058,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24488,6 +25080,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24509,6 +25102,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -24530,6 +25124,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
